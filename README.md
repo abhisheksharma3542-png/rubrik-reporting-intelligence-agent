@@ -29,3 +29,15 @@ This pilot was built to satisfy the **PEO "Agentic Minimum"** checklist.
    Open your terminal and pull the 8B model (this is about 5GB):
    ```bash
    ollama pull qwen3:8b
+
+##Set up the Python environment:
+Navigate to the project folder and create a virtual environment:##
+python3 -m venv .venv
+source .venv/bin/activate
+
+##Install the dependencies:##
+pip install streamlit pandas ollama
+
+##Run the application:#
+
+streamlit run app.py
