@@ -5,6 +5,7 @@ A read-only, autonomous AI agent designed to investigate Rubrik Security Cloud (
 This pilot was built to satisfy the **PEO "Agentic Minimum"** checklist.
 
 ## 🏗️ Architecture
+```mermaid
 graph TD
     %% Define styles
     classDef ui fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
@@ -39,7 +40,7 @@ graph TD
     class AgentEngine,Guardrails,Evidence agent;
     class MCP,Tools mcp;
     class Memory,CSV data;
-    
+
 *   **Framework:** Custom ReAct Loop (Python)
 *   **LLM:** `qwen3:8b` via Ollama (Local)
 *   **UI:** Streamlit
