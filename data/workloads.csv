@@ -1,0 +1,106 @@
+object_id,object,object_type,object_state,protection_status,sla_domain,last_successful_backup,latest_archival,latest_replication,cluster,location,env,owner_app,local_storage_gb,archival_storage_gb
+OBJ-001,PRD-CLM-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 08:06,2026-11-21 08:50,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Claims,1101.0,1274.33
+OBJ-002,PRD-CLM-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 06:44,2026-11-21 07:48,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Claims,1225.85,1162.18
+OBJ-003,PRD-CLM-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:37,2026-11-21 01:22,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Claims,126.42,139.14
+OBJ-004,PRD-CLM-UTL01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 01:03,2026-11-21 01:48,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Claims,217.51,208.73
+OBJ-005,NPR-CLM-WEB02,vSphere VM,Active,Protected,np_avsvm_14d_weekly,2026-11-20 00:49,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,nonprod,Claims,196.91,0.0
+OBJ-006,PRD-ELG-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 07:17,2026-11-21 08:34,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Eligibility,979.05,656.91
+OBJ-007,PRD-ELG-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:41,2026-11-21 01:40,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Eligibility,232.12,197.6
+OBJ-008,PRD-ELG-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 01:06,2026-11-21 01:47,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Eligibility,116.28,72.18
+OBJ-009,PRD-ELG-UTL01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 01:05,2026-11-21 01:55,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Eligibility,251.63,151.21
+OBJ-010,NPR-ELG-WEB02,vSphere VM,Active,Protected,np_avsvm_14d_weekly,2026-11-19 00:37,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,nonprod,Eligibility,145.99,0.0
+OBJ-011,PRD-PRV-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 06:34,2026-11-21 07:36,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Provider,1073.24,745.85
+OBJ-012,PRD-PRV-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 01:32,2026-11-21 02:25,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Provider,585.05,431.09
+OBJ-013,PRD-PRV-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:30,2026-11-21 01:29,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Provider,125.67,149.82
+OBJ-014,PRD-PRV-UTL01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:40,2026-11-21 02:00,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Provider,189.88,172.23
+OBJ-015,NPR-PRV-WEB02,vSphere VM,Active,Protected,np_avsvm_14d_weekly,2026-11-16 00:41,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,nonprod,Provider,98.1,0.0
+OBJ-016,PRD-RPT-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 07:04,2026-11-21 08:29,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Reporting,1380.51,980.06
+OBJ-017,PRD-RPT-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:55,2026-11-19 02:13,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Reporting,504.3,537.86
+OBJ-018,PRD-RPT-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:26,2026-11-21 01:27,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Reporting,112.38,73.94
+OBJ-019,PRD-RPT-UTL01,vSphere VM,Active,Unprotected,Unprotected,N/A,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Reporting,0.0,0.0
+OBJ-020,NPR-RPT-WEB02,vSphere VM,Active,Protected,np_avsvm_14d_weekly,2026-11-19 00:42,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,nonprod,Reporting,189.79,0.0
+OBJ-021,PRD-AUT-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:33,2026-11-21 01:46,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Authorization,167.75,132.98
+OBJ-022,PRD-AUT-APP02,vSphere VM,Active,Unprotected,Unprotected,N/A,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Authorization,0.0,0.0
+OBJ-023,PRD-AUT-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:46,2026-11-21 01:31,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Authorization,106.97,65.9
+OBJ-024,NPR-AUT-WEB02,vSphere VM,Active,Protected,np_avsvm_14d,2026-11-21 00:58,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,nonprod,Authorization,163.4,0.0
+OBJ-025,NPR-AUT-UTL01,vSphere VM,Relic,Protected,np_avsvm_14d,2026-10-12 00:00,2026-09-28 00:00,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,nonprod,Authorization,129.51,145.34
+OBJ-026,PRD-INT-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:51,2026-11-21 02:17,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Integration,317.38,247.79
+OBJ-027,PRD-INT-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:39,2026-11-21 01:33,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Integration,206.25,245.9
+OBJ-028,PRD-INT-WEB01,vSphere VM,Active,Unprotected,Unprotected,N/A,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,prod,Integration,0.0,0.0
+OBJ-029,NPR-INT-WEB02,vSphere VM,Relic,Protected,np_avsvm_14d,2026-09-26 00:00,2026-09-12 00:00,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,nonprod,Integration,112.41,125.26
+OBJ-030,NPR-INT-UTL01,vSphere VM,Active,Protected,np_avsvm_14d,2026-11-21 01:11,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,nonprod,Integration,336.21,0.0
+OBJ-031,PRD-FIN-APP01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 01:16,2026-11-21 02:04,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Finance,280.3,319.4
+OBJ-032,PRD-FIN-APP02,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:59,2026-11-21 02:09,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-02,prod,Finance,327.21,233.52
+OBJ-033,PRD-FIN-WEB01,vSphere VM,Active,Protected,pr_avsvm_30d,2026-11-21 00:41,2026-11-21 01:30,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,prod,Finance,89.52,73.29
+OBJ-034,NPR-FIN-WEB02,vSphere VM,Relic,Protected,np_avsvm_14d,2026-09-17 00:00,2026-10-09 00:00,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-03,nonprod,Finance,105.88,114.01
+OBJ-035,NPR-FIN-UTL01,vSphere VM,Active,Protected,np_avsvm_14d,2026-11-21 01:15,N/A,N/A,rubrik-cc-avs-eus-01,avs-vcenter-eus-01/avs-esx-01,nonprod,Finance,314.68,0.0
+OBJ-036,_Common,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Shared,0.0,0.0
+OBJ-037,ClaimsDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 01:38,2026-11-21 02:49,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Claims,2360.04,2388.55
+OBJ-038,ClaimsHistory,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:45,2026-11-21 01:34,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Claims,863.65,680.28
+OBJ-039,ClaimsStage,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 01:10,2026-11-21 02:36,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Claims,857.95,720.73
+OBJ-040,EligibilityDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:55,2026-11-21 02:24,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Eligibility,106.8,78.35
+OBJ-041,EligibilityStage,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:19,2026-11-21 01:08,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Eligibility,107.11,109.32
+OBJ-042,MemberMaster,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:28,2026-11-21 01:41,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Eligibility,443.29,334.21
+OBJ-043,MemberAudit,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:49,2026-11-21 01:50,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Eligibility,231.98,239.02
+OBJ-044,EDI_Inbound,SQL Server DB,Active,Unprotected,Unprotected,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLPRD01,prod,Integration,0.0,0.0
+OBJ-045,_Common,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Shared,0.0,0.0
+OBJ-046,ProviderDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:30,2026-11-17 01:19,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Provider,201.27,228.77
+OBJ-047,ProviderCredential,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:26,2026-11-17 01:30,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Provider,565.73,368.47
+OBJ-048,ContractDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 01:02,2026-11-17 02:11,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Provider,1033.7,1078.04
+OBJ-049,AuthorizationDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:58,2026-11-17 01:49,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Authorization,147.05,147.38
+OBJ-050,AuthWorkflow,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:50,2026-11-17 01:31,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Authorization,218.61,250.74
+OBJ-051,ReferralDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-16 00:15,2026-11-16 01:41,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Authorization,40.77,34.78
+OBJ-052,ReferralAudit,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:49,2026-11-17 01:49,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Authorization,147.78,151.91
+OBJ-053,UtilMgmtDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-17 00:55,2026-11-17 02:05,N/A,rubrik-cc-avs-eus-01,SQLPRD02,prod,Authorization,466.5,481.22
+OBJ-054,_Common,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Shared,0.0,0.0
+OBJ-055,FinanceGL,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:44,2026-11-21 01:56,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Finance,819.71,764.85
+OBJ-056,FinanceAP,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:47,2026-11-21 02:12,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Finance,167.66,127.87
+OBJ-057,FinanceAR,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 01:02,2026-11-21 02:25,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Finance,832.24,567.73
+OBJ-058,PaymentsDB,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:48,2026-11-21 01:44,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Finance,699.53,830.48
+OBJ-059,ReportingDW,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Reporting,0.0,0.0
+OBJ-060,ReportingStage,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:54,2026-11-21 02:18,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Reporting,241.5,232.03
+OBJ-061,DataMart_Quality,SQL Server DB,Active,Protected,pr_sql_32d,2026-11-21 00:44,2026-11-21 01:45,N/A,rubrik-cc-avs-eus-01,SQLPRD03,prod,Reporting,78.1,91.81
+OBJ-062,_Common,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Shared,0.0,0.0
+OBJ-063,ClaimsDB_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 00:44,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Claims,225.45,0.0
+OBJ-064,EligibilityDB_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-20 00:48,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Eligibility,328.17,0.0
+OBJ-065,ProviderDB_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 01:04,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Provider,850.42,0.0
+OBJ-066,AuthorizationDB_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 01:02,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Authorization,250.37,0.0
+OBJ-067,ReportingDW_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 01:12,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Reporting,449.09,0.0
+OBJ-068,FinanceGL_UAT,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 01:06,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR01,nonprod,Finance,397.97,0.0
+OBJ-069,_Common,SQL Server DB,Active,DoNotProtect,Do Not Protect,N/A,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Shared,0.0,0.0
+OBJ-070,ClaimsDB_DEV,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 00:21,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Claims,90.28,0.0
+OBJ-071,EligibilityDB_DEV,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 01:19,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Eligibility,573.54,0.0
+OBJ-072,ProviderDB_DEV,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 00:38,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Provider,140.74,0.0
+OBJ-073,IntegrationDB_DEV,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 00:42,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Integration,516.3,0.0
+OBJ-074,ReportingDW_DEV,SQL Server DB,Active,Protected,np_sql_14d,2026-11-21 00:43,N/A,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Reporting,284.52,0.0
+OBJ-075,TestData_Scratch,SQL Server DB,Relic,Protected,np_sql_14d,2026-10-03 00:00,2026-10-12 00:00,N/A,rubrik-cc-avs-eus-01,SQLNPR02,nonprod,Shared,204.59,215.43
+OBJ-076,NASFS01:/claims_docs,NAS Share,Active,Protected,pr_nas_90d,2026-11-18 01:12,2026-11-18 02:21,N/A,rubrik-cc-avs-eus-01,NASFS01,prod,Claims,9754.62,6002.16
+OBJ-077,NASFS02:/finance_exports,NAS Share,Active,Unprotected,Unprotected,N/A,N/A,N/A,rubrik-cc-avs-eus-01,NASFS02,prod,Finance,0.0,0.0
+OBJ-078,NASFS03:/media_scans,NAS Share,Active,Protected,pr_nas_90d,2026-11-21 01:53,2026-11-21 03:03,N/A,rubrik-cc-avs-eus-01,NASFS03,prod,Claims,51908.24,54738.74
+OBJ-079,LNXFS01:linux_app_fs,Linux Fileset,Active,Protected,pr_fileset_30d,2026-11-19 00:44,N/A,N/A,rubrik-cc-avs-eus-01,LNXFS01,prod,Integration,592.77,0.0
+OBJ-080,WINFS01:win_data_fs,Windows Fileset,Active,Protected,pr_fileset_30d,2026-11-21 01:02,N/A,N/A,rubrik-cc-avs-eus-01,WINFS01,prod,Finance,790.35,0.0
+OBJ-081,azeus-clm-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 02:25,2026-11-16 03:29,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Claims,0.0,948.6
+OBJ-082,azeus-clm-app02,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 02:23,2026-11-16 03:06,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Claims,0.0,1010.97
+OBJ-083,azeus-clm-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:44,2026-11-21 01:37,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Claims,0.0,289.8
+OBJ-084,azeus-clm-web02,Azure VM,Active,Protected,np_azurevm_14d_weekly,2026-11-16 01:19,N/A,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,nonprod,Claims,0.0,139.94
+OBJ-085,azeus-elg-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 02:38,2026-11-16 03:47,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Eligibility,0.0,904.07
+OBJ-086,azeus-elg-app02,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 02:40,2026-11-16 04:00,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Eligibility,0.0,954.2
+OBJ-087,azeus-elg-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:51,2026-11-21 01:31,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Eligibility,0.0,309.86
+OBJ-088,azeus-elg-web02,Azure VM,Active,Protected,np_azurevm_14d_weekly,2026-11-21 00:55,N/A,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,nonprod,Eligibility,0.0,528.15
+OBJ-089,azeus-prv-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 03:05,2026-11-16 04:14,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Provider,0.0,813.12
+OBJ-090,azeus-prv-app02,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-16 02:28,2026-11-16 03:42,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Provider,0.0,1256.95
+OBJ-091,azeus-prv-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 01:12,2026-11-21 02:06,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Provider,0.0,292.88
+OBJ-092,azeus-prv-web02,Azure VM,Active,Protected,np_azurevm_14d_weekly,2026-11-18 00:52,N/A,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,nonprod,Provider,0.0,356.17
+OBJ-093,azeus-rpt-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:34,2026-11-21 01:21,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Reporting,0.0,408.29
+OBJ-094,azeus-rpt-app02,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:49,2026-11-20 02:34,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Reporting,0.0,709.71
+OBJ-095,azeus-rpt-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:55,2026-11-21 01:41,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Reporting,0.0,475.84
+OBJ-096,azeus-rpt-web02,Azure VM,Relic,Protected,np_azurevm_14d,2026-09-26 00:00,2026-10-09 00:00,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,nonprod,Reporting,0.0,1333.64
+OBJ-097,azeus-aut-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 01:05,2026-11-21 02:18,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Authorization,0.0,194.53
+OBJ-098,azeus-aut-app02,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:42,2026-11-21 02:03,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Authorization,0.0,257.87
+OBJ-099,azeus-aut-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 01:04,2026-11-21 02:29,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Authorization,0.0,428.35
+OBJ-100,azeus-aut-web02,Azure VM,Relic,Protected,np_azurevm_14d,2026-09-30 00:00,2026-09-07 00:00,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,nonprod,Authorization,0.0,1077.2
+OBJ-101,azeus-int-web01,Azure VM,Active,Unprotected,Unprotected,N/A,N/A,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Integration,0.0,0.0
+OBJ-102,azeus-int-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 00:43,2026-11-21 01:55,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Integration,0.0,498.15
+OBJ-103,azeus-fin-app01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 01:12,2026-11-21 01:55,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Finance,0.0,466.66
+OBJ-104,azeus-fin-app02,Azure VM,Active,Unprotected,Unprotected,N/A,N/A,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Finance,0.0,0.0
+OBJ-105,azeus-fin-web01,Azure VM,Active,Protected,pr_azurevm_30d,2026-11-21 01:00,2026-11-21 01:47,N/A,RSC-Exocompute-Azure-EUS,azure-sub-prod-eus,prod,Finance,0.0,670.59

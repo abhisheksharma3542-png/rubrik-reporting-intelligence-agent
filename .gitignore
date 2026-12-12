@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Logs & Local State
+logs/
+chroma_db/
+memory/notes.json
+
+# Mac OS
+.DS_Store
+
+# IDE
+.vscode/
