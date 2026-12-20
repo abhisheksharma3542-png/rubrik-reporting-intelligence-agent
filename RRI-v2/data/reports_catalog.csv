@@ -1,0 +1,7 @@
+id,name,report_category,report_view_type,scheduled_reports_count,dataset
+7,Object Capacity Overview_Daily,CAPACITY_MANAGEMENT,OBJECT_CAPACITY (placeholder),1,capacity_daily
+46,Protection Report_VMware_Infra,HEALTH_AND_PERFORMANCE,PROTECTION_REPORT,1,workloads
+57,VM Protection Report,HEALTH_AND_PERFORMANCE,PROTECTION_REPORT,0,workloads
+68,Daily_Protection Report_Azure_VMs,HEALTH_AND_PERFORMANCE,PROTECTION_REPORT,1,workloads
+71,Protection Task Detail_Daily,HEALTH_AND_PERFORMANCE,PROTECTION_TASK_DETAIL (placeholder),1,task_detail
+72,SLA Compliance_Daily,SLA_COMPLIANCE (placeholder),SLA_COMPLIANCE (placeholder),1,sla_compliance
