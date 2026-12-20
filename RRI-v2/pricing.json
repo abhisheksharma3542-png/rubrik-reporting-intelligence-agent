@@ -1,0 +1,9 @@
+{
+  "models": {
+    "qwen3:8b (local)": {"input_per_mtok": 0.0, "output_per_mtok": 0.0},
+    "gpt-oss:20b": {"input_per_mtok": 2.50, "output_per_mtok": 10.00},
+    "Production model (enter your rates)": {"input_per_mtok": 2.50, "output_per_mtok": 10.00}
+  },
+  "tool_call_usd": 0.0,
+  "projection": {"runs_per_day": 10, "followups_per_run": 3}
+}

@@ -1,0 +1,11 @@
+sla_domain,applies_to,frequency_hours,retention_days,archival,backup_window_minutes,last_modified,change_note
+pr_sql_32d,SQL Server DB,24,32,True,300,2026-07-24,
+np_sql_14d,SQL Server DB,24,14,False,300,2026-07-24,
+pr_avsvm_30d,vSphere VM,24,30,True,360,2026-06-24,
+np_avsvm_14d,vSphere VM,24,14,False,360,2026-06-24,
+np_avsvm_14d_weekly,vSphere VM,168,14,False,360,2026-08-23,
+pr_azurevm_30d,Azure VM,24,30,True,90,2026-11-16,Backup window narrowed from 360 to 90 minutes; effective from the next backup cycle
+np_azurevm_14d,Azure VM,24,14,False,360,2026-06-24,
+np_azurevm_14d_weekly,Azure VM,168,14,False,360,2026-08-23,
+pr_nas_90d,NAS Share,24,90,True,360,2026-05-05,
+pr_fileset_30d,Fileset,24,30,False,360,2026-05-05,
